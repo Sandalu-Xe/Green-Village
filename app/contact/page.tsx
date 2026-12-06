@@ -1,3 +1,4 @@
+import { ContactForm } from "./contact-form";
 import type { Metadata } from "next";
 import { PageHero, SectionHeading } from "../components";
 
@@ -10,16 +11,18 @@ export default function ContactPage() {
         <PageHero
           eyebrow="Contact & plan your visit"
           title="Tell Gunarathna what kind of journey you hope for."
-          intro="Start with a stay, a guided tour or both. Use the secure Airbnb pages below to check availability and contact the host."
+          intro="Start with a stay, a guided tour or both. Send us a message, or use the secure Airbnb pages below to check availability."
           image="/images/stay/7145002ed9686a48.avif"
           imageAlt="Peaceful river bordered by tropical greenery near Green Village"
         />
+
+        <section className="section"><div className="shell contact-grid"><div><SectionHeading eyebrow="Contact us" title="Let’s plan your visit." /><p>Send your questions to Gunarathna using the form. An enquiry is not a confirmed booking.</p></div><ContactForm /></div></section>
 
         <section className="section">
           <div className="shell contact-grid">
             <div>
               <SectionHeading eyebrow="Choose where to begin" title="A clear path to your visit." />
-              <p className="contact-intro">Direct contact details have not been published here without confirmation. The Airbnb links provide a secure way to see live details and message Gunarathna.</p>
+              <p className="contact-intro">The Airbnb links provide a secure way to see live availability, book your visit and message Gunarathna.</p>
             </div>
             <div className="contact-options">
               <article>
