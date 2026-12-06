@@ -3,7 +3,8 @@
 import { useEffect } from "react";
 
 const cardSelector = ".feature-card, .experience-row, .info-card, .place-card, .journey-card, .transport-card, .landmark-card";
-const motionSelector = `${cardSelector}, .story-grid, .quote-grid, .prose`;
+const imageSelector = ".story-photo, .impact-image";
+const motionSelector = `${cardSelector}, ${imageSelector}, .section-heading, .story-copy, .quote-grid, .prose, .closing-cta__inner`;
 
 export function ImageMotion() {
   useEffect(() => {
@@ -32,7 +33,8 @@ export function ImageMotion() {
       elements.forEach((element) => {
         const siblings = Array.from(element.parentElement?.children ?? []);
         const index = siblings.indexOf(element);
-        element.style.setProperty("--reveal-delay", `${element.matches(cardSelector) ? Math.min(index * 50, 100) : 0}ms`);
+        element.dataset.motion = element.matches(imageSelector) ? "image" : element.matches(".section-heading") ? "heading" : "content";
+        element.style.setProperty("--reveal-delay", `${element.matches(cardSelector) ? Math.min(index * 80, 160) : 0}ms`);
         // Keep restored scroll positions and anything already read immediately visible.
         if (element.getBoundingClientRect().top < window.innerHeight * .85) reveal(element);
         element.classList.add("motion-ready");

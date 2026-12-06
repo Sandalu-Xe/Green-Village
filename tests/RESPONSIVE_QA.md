@@ -23,3 +23,9 @@ Replaced long clipping reveals and flying/spinning gallery entrances with 400ms 
 Verified in the in-app browser: homepage gallery at 320px, Enter/Space expansion, repeated toggling, collapse, retained button focus, six collapsed / 24 expanded photos, and no horizontal overflow. Desktop expansion at 1440px also preserves focus and viewport width. Captured the 390px mobile album. No console errors observed. Typecheck, lint, production build and all 11 regression tests passed.
 
 Reduced-motion CSS and preference listener were inspected; OS preference switching, real-phone frame rates and throttled performance were not measured in this pass. Menu opening is 220ms; closing is immediate to avoid delaying focus and hidden-state updates. The separately referenced WEBSITE_ANIMATION_GUIDELINES.md was not supplied or found.
+
+## Editorial animation refresh — 6 December 2026
+
+Added staged, fully opaque hero settling, a drawn gold heading accent, one-time scroll entrances for section headings, host photographs and copy, staggered cards, stronger pointer hover feedback and a short album reveal. Mobile entrances use smaller travel and no stagger. Reduced-motion and print styles disable animation; keyboard focus reveals sections immediately. No animation library, continuous animation loop or scroll event listener was added. Contact behavior and visible copy are unchanged.
+
+Validation: production build, TypeScript, ESLint and all 16 regression/API tests passed. Browser automation was unavailable in this session, so visual quality, real-device performance and the new animation frames remain unverified. Earlier viewport checks above describe earlier revisions, not this refresh.

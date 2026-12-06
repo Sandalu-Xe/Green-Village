@@ -1,30 +1,58 @@
-/* A Warm Welcome: short, one-time entrances; no scroll loop or animation library. */
+/* Editorial motion: one observer, one-time entrances, no animation dependencies. */
+:root { --motion-ease: cubic-bezier(.22,1,.36,1); }
 .motion-ready {
   opacity: 0;
-  translate: 0 10px;
-  transition: opacity 400ms ease, translate 400ms cubic-bezier(.2,.75,.25,1);
+  translate: 0 28px;
+  transition: opacity 600ms ease, translate 700ms var(--motion-ease);
   transition-delay: var(--reveal-delay, 0ms);
 }
+.motion-ready[data-motion="image"] { translate: 0 20px; }
 .motion-ready.is-visible, .motion-ready:focus-within { opacity: 1; translate: none; }
-.home-hero__content > p:not(.eyebrow) { animation: welcome-settle 380ms ease both; }
-@keyframes welcome-settle { from { translate: 0 8px; } to { translate: none; } }
-@keyframes album-reveal { from { opacity: .25; } to { opacity: 1; } }
-@keyframes menu-welcome { from { opacity: 0; translate: 0 -4px; } to { opacity: 1; translate: none; } }
+/* A growing accent gives section entrances a distinct visual rhythm. */
+.section-heading::after {
+  content: ""; display: block; width: 64px; height: 3px; margin-top: 22px;
+  border-radius: 4px; background: linear-gradient(90deg, var(--gold), var(--clay));
+  transform-origin: left; transition: transform 800ms var(--motion-ease);
+}
+.section-heading.motion-ready:not(.is-visible)::after { transform: scaleX(0); }
+.section-heading.motion-ready:focus-within::after { transform: scaleX(1); }
+.home-hero__content > .eyebrow { animation: hero-arrive 550ms var(--motion-ease) both; }
+.home-hero__content > h1 { animation: hero-arrive 700ms var(--motion-ease) 60ms both; }
+.home-hero__content > .hero-copy { animation: hero-arrive 750ms var(--motion-ease) 120ms both; }
+.home-hero__content > .button-row { animation: hero-arrive 800ms var(--motion-ease) 180ms both; }
+/* Hero text stays opaque and usable throughout its short settling animation. */
+@keyframes hero-arrive { from { translate: 0 16px; } to { translate: none; } }
+.home-hero h1 em {
+  background-image: linear-gradient(transparent 88%, #d7a74566 88%, #d7a74566 96%, transparent 96%);
+  background-repeat: no-repeat; background-size: 100% 100%;
+  animation: ink-accent 900ms var(--motion-ease) 200ms both;
+}
+@keyframes ink-accent { from { background-size: 0% 100%; } to { background-size: 100% 100%; } }
+@keyframes album-reveal { from { opacity: .25; translate: 0 12px; } to { opacity: 1; translate: none; } }
+@keyframes menu-welcome { from { opacity: 0; translate: 0 -6px; } to { opacity: 1; translate: none; } }
 .mobile-nav[open] nav { animation: menu-welcome 220ms ease; }
-/* Closing is immediate so hidden navigation never retains keyboard focus. */
-.button { transition-duration: 160ms; }
-.button:active { transform: scale(.985); }
-.gallery-stage.is-open .gallery-item:nth-child(n + 7) { animation: album-reveal 400ms ease; }
-.feature-card__image { transition: transform 240ms ease; }
+.gallery-stage.is-open .gallery-item:nth-child(n + 7) { animation: album-reveal 450ms var(--motion-ease); }
+.button { transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease; }
+.button:active { transform: scale(.975); }
+.feature-card { transition: box-shadow 300ms ease, border-color 300ms ease; }
+.feature-card__image { transition: transform 650ms var(--motion-ease); }
+.feature-card__number { transition: background 250ms ease, color 250ms ease; }
+.feature-card:focus-within { border-color: var(--forest); box-shadow: 0 18px 40px #18312614; }
+.feature-card__body { background: linear-gradient(145deg, #fffdf8, #f5f3ed); border-radius: 0 0 24px 24px; }
+.closing-cta { background-image: radial-gradient(ellipse at 95% 0%, #d7a74528, transparent 65%); }
 @media (hover: hover) and (pointer: fine) {
-  .feature-card:hover .feature-card__image { transform: scale(1.025); }
-  .text-link > span { display: inline-block; transition: translate 200ms ease; }
-  .text-link:hover > span { translate: 3px 0; }
-  .journey-card:hover, .transport-card:hover, .landmark-card:hover { transform: translateY(-2px); }
-  .journey-card:hover .journey-card__icon, .transport-card:hover .transport-card__icon { transform: scale(1.025); }
+  .feature-card:hover { border-color: #a3b19c; box-shadow: 0 22px 48px #18312620; }
+  .feature-card:hover .feature-card__image { transform: scale(1.055); }
+  .feature-card:hover .feature-card__number { background: var(--forest); color: white; }
+  .button:hover { box-shadow: 0 8px 22px #18312622; }
+  .text-link > span { display: inline-block; transition: translate 250ms var(--motion-ease); }
+  .text-link:hover > span { translate: 5px 0; }
+  .journey-card:hover, .transport-card:hover, .landmark-card:hover { transform: translateY(-3px); }
+  .journey-card:hover .journey-card__icon, .transport-card:hover .transport-card__icon { transform: scale(1.04); }
 }
 @media (max-width: 620px) {
-  .motion-ready { transition-delay: 0ms; }
+  .motion-ready { translate: 0 14px; transition-duration: 450ms; transition-delay: 0ms; }
+  .motion-ready.is-visible, .motion-ready:focus-within { translate: none; }
   .gallery-stage.is-stacked { min-height: 0; }
   .gallery-stage.is-stacked .gallery-grid { display: grid; height: auto; cursor: auto; }
   .gallery-stage.is-stacked .gallery-item, .gallery-stage.is-stacked .gallery-item--tall {
@@ -43,5 +71,6 @@
 }
 @media (prefers-reduced-motion: reduce), print {
   .motion-ready { opacity: 1; translate: none; transition: none; }
+  .section-heading.motion-ready::after { transform: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
