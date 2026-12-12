@@ -1,3 +1,4 @@
+import { GlassNavigation } from "../glass-navigation";
 import { GlassButton } from "@/components/liquid-glass";
 import { navItems } from "../_data/site";
 import { NavigationBehavior } from "../navigation-behavior";
@@ -11,9 +12,7 @@ export function Header() {
           <span className="brand__mark"><img src="/green-village-logo.png" alt="" /></span>
           <span><strong>Green Village</strong><small>Anuradhapura</small></span>
         </a>
-        <nav className="site-nav" aria-label="Main navigation">
-          {navItems.map((item) => <a href={item.href} key={item.href}>{item.label}</a>)}
-        </nav>
+        <GlassNavigation />
         <details className="mobile-nav">
           <summary aria-label="Open navigation"><span>Menu</span><span aria-hidden="true">☰</span></summary>
           <nav aria-label="Mobile navigation">

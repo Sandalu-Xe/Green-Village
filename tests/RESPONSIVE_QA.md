@@ -43,3 +43,9 @@ The npm audit reported 12 dependency findings, including existing Next.js and cr
 Integrated the official GlassActionButton for contact submission. Native form validation runs before sending; the returned promise resolves only after an accepted API response. Errors reject, retain the draft and present a retry state. Fields are disabled while sending, the synchronous pending guard blocks duplicate requests, and success resets after five seconds. Native submit semantics retain Enter-key submission. Primary booking/planning/gallery links use GlassButton with actual anchors, not simulated async success.
 
 Validation: typecheck, ESLint, production build and all 18 tests passed. New action-promise tests cover pending resolution, rate limits, provider errors, malformed responses and network failures. The local production preview on port 3015 returned HTTP 200 for Contact and Home before push. No real email was sent. Visual animation, keyboard behaviour in a browser and real-device performance remain unverified in this pass.
+
+## Segmented glass navigation — 12 December 2026
+
+Adapted the GlassTabs visual concept with the library's GlassLayer on a sliding decorative pill, retaining native page links rather than changing navigation into a radio group. Hover/focus previews a link; leaving restores the current route, indicated with aria-current. ResizeObserver tracks link widths without a scroll loop. Mobile disclosure and its link destinations are preserved; its active item receives matching glass styling. Reduced motion disables CSS travel.
+
+Typecheck, ESLint, production build and all 18 tests passed. Local production home returned HTTP 200 before push. Visual positioning, hover, keyboard focus, resize and mobile layout are implemented but not browser-verified in this pass.
