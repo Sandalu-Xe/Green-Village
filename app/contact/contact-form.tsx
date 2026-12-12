@@ -1,5 +1,6 @@
 "use client";
 
+import { GlassButton } from "@/components/liquid-glass";
 import { useRef, useState, type FormEvent } from "react";
 
 export function ContactForm() {
@@ -42,7 +43,7 @@ export function ContactForm() {
       <textarea id="contact-message" name="message" rows={7} required minLength={10} maxLength={5000} aria-describedby="contact-help" />
       <div className="contact-honeypot" aria-hidden="true"><label htmlFor="contact-website">Leave this empty</label><input id="contact-website" name="website" tabIndex={-1} autoComplete="off" /></div>
       <p id="contact-help">Include your preferred dates, number of guests and any questions. We use your name, email and message to respond to your enquiry. Messages are processed through Cloudflare and Resend and delivered to our Gmail inbox.</p>
-      <button className="button button--forest" type="submit" disabled={status === "sending"}>{status === "sending" ? "Sending…" : "Send message"}</button>
+      <GlassButton material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest" type="submit" disabled={status === "sending"}>{status === "sending" ? "Sending…" : "Send message"}</GlassButton>
       <p role="status" aria-live="polite" className={`contact-status contact-status--${status}`}>{notice}</p>
       <noscript>Please enable JavaScript to send this form, or use the Airbnb links below.</noscript>
     </form>

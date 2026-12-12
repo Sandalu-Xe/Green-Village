@@ -29,3 +29,11 @@ Reduced-motion CSS and preference listener were inspected; OS preference switchi
 Added staged, fully opaque hero settling, a drawn gold heading accent, one-time scroll entrances for section headings, host photographs and copy, staggered cards, stronger pointer hover feedback and a short album reveal. Mobile entrances use smaller travel and no stagger. Reduced-motion and print styles disable animation; keyboard focus reveals sections immediately. No animation library, continuous animation loop or scroll event listener was added. Contact behavior and visible copy are unchanged.
 
 Validation: production build, TypeScript, ESLint and all 16 regression/API tests passed. Browser automation was unavailable in this session, so visual quality, real-device performance and the new animation frames remain unverified. Earlier viewport checks above describe earlier revisions, not this refresh.
+
+## Liquid Glass integration — 12 December 2026
+
+Official GlassButton controls replace the two hero links and contact submit button; GlassTabs filters the dedicated gallery between All, Stay and Tours. Initial content and all photos remain available. A production build was run locally at http://127.0.0.1:3015 before pushing. Home, Gallery and Contact returned HTTP 200. TypeScript, application ESLint, production build and all 16 tests passed; the gallery content baseline adds only the new filter labels.
+
+Browser UI verification could not complete: native Chrome control was interrupted, then Safari timed out. Pointer/keyboard filtering, WebGL rendering, mobile layout, reduced-motion behaviour and actual form submission through the new button are therefore not claimed as tested. Local preview is static-only and sends no email. Upstream WebGL fallback/reduced-motion handling was inspected, not exercised.
+
+The npm audit reported 12 dependency findings, including existing Next.js and cross-spawn critical advisories. No automatic major/broad dependency fix was applied in this UI change; this requires separate remediation and verification.

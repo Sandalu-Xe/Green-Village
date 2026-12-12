@@ -1,3 +1,4 @@
+import { GalleryViews } from "./gallery-views";
 import type { Metadata } from "next";
 import { PageHero, PhotoGrid, SectionHeading, SimpleCta } from "../components";
 import { stayPhotos, tourPhotos } from "../gallery-data";
@@ -19,6 +20,7 @@ export default function GalleryPage() {
           imageAlt="Guests walking beside an ancient reservoir in Anuradhapura"
         />
 
+        <GalleryViews>
         <section className="section gallery-section gallery-section--stay">
           <div className="shell">
             <div className="gallery-heading-row">
@@ -46,6 +48,7 @@ export default function GalleryPage() {
             <PhotoGrid photos={tourPhotos} />
           </div>
         </section>
+        </GalleryViews>
         <SimpleCta />
       </main>
     </>

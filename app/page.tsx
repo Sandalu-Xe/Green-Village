@@ -1,3 +1,4 @@
+import { GlassButton } from "@/components/liquid-glass";
 import { experienceCards, reviews } from "./_data/site";
 import {
   Gallery,
@@ -19,8 +20,8 @@ export default function Home() {
               a local English teacher, volunteer and Airbnb&apos;s highest-reviewed guide.
             </p>
             <div className="button-row">
-              <a className="button button--clay" href="/stay">Explore the homestay</a>
-              <a className="button button--ghost-light" href="/experiences">Tour with Gunarathna</a>
+              <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button"><a href="/stay">Explore the homestay</a></GlassButton>
+              <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--cream"><a href="/experiences">Tour with Gunarathna</a></GlassButton>
             </div>
           </div>
           <div className="hero-note">Thalawa · North Central Province · Sri Lanka</div>
