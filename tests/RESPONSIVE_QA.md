@@ -37,3 +37,9 @@ Official GlassButton controls replace the two hero links and contact submit butt
 Browser UI verification could not complete: native Chrome control was interrupted, then Safari timed out. Pointer/keyboard filtering, WebGL rendering, mobile layout, reduced-motion behaviour and actual form submission through the new button are therefore not claimed as tested. Local preview is static-only and sends no email. Upstream WebGL fallback/reduced-motion handling was inspected, not exercised.
 
 The npm audit reported 12 dependency findings, including existing Next.js and cross-spawn critical advisories. No automatic major/broad dependency fix was applied in this UI change; this requires separate remediation and verification.
+
+## Contact action button — 12 December 2026
+
+Integrated the official GlassActionButton for contact submission. Native form validation runs before sending; the returned promise resolves only after an accepted API response. Errors reject, retain the draft and present a retry state. Fields are disabled while sending, the synchronous pending guard blocks duplicate requests, and success resets after five seconds. Native submit semantics retain Enter-key submission. Primary booking/planning/gallery links use GlassButton with actual anchors, not simulated async success.
+
+Validation: typecheck, ESLint, production build and all 18 tests passed. New action-promise tests cover pending resolution, rate limits, provider errors, malformed responses and network failures. The local production preview on port 3015 returned HTTP 200 for Contact and Home before push. No real email was sent. Visual animation, keyboard behaviour in a browser and real-device performance remain unverified in this pass.

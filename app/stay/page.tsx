@@ -1,3 +1,4 @@
+import { GlassButton } from "@/components/liquid-glass";
 import type { Metadata } from "next";
 import { PageHero, SectionHeading, SimpleCta } from "../components";
 
@@ -21,7 +22,7 @@ export default function StayPage() {
             <div className="prose">
               <p>The Airbnb listing offers a private guesthouse room for up to four guests, with one bedroom, two beds and a private bathroom.</p>
               <p>Air conditioning, free parking and a garden setting make it a practical base. The family home is nearby, so guests can join cooking, meals and everyday life whenever they wish.</p>
-              <a className="button button--forest" href="https://www.airbnb.com/rooms/13886001" target="_blank" rel="noreferrer">View availability on Airbnb ↗</a>
+              <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest"><a href="https://www.airbnb.com/rooms/13886001" target="_blank" rel="noreferrer">View availability on Airbnb ↗</a></GlassButton>
             </div>
           </div>
         </section>

@@ -1,3 +1,4 @@
+import { GlassButton } from "@/components/liquid-glass";
 import { navItems } from "../_data/site";
 import { NavigationBehavior } from "../navigation-behavior";
 
@@ -20,7 +21,7 @@ export function Header() {
             <a className="mobile-nav__plan" href="/contact">Plan your visit</a>
           </nav>
         </details>
-        <a className="button button--small button--forest header-cta" href="/contact">Plan your visit</a>
+        <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest header-cta"><a href="/contact">Plan your visit</a></GlassButton>
       </div>
     </header>
   );

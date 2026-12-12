@@ -1,3 +1,4 @@
+import { GlassButton } from "@/components/liquid-glass";
 import { reviews } from "../_data/site";
 import type { Metadata } from "next";
 import { PageHero, SectionHeading, SimpleCta } from "../components";
@@ -55,9 +56,9 @@ export default function ReviewsPage() {
               intro="Green Village does not invent or rewrite ratings. Use these links to read every published review directly on Airbnb."
             />
             <div className="button-row">
-              <a className="button button--forest" href="https://www.airbnb.com/rooms/13886001?modal=REVIEWS" target="_blank" rel="noreferrer">All homestay reviews ↗</a>
-              <a className="button button--outline" href="https://www.airbnb.co.uk/experiences/471573?modal=REVIEWS" target="_blank" rel="noreferrer">All tour reviews ↗</a>
-              <a className="button button--outline" href="https://www.airbnb.com/users/profile/1462830811218687281" target="_blank" rel="noreferrer">Verified host profile ↗</a>
+              <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest"><a href="https://www.airbnb.com/rooms/13886001?modal=REVIEWS" target="_blank" rel="noreferrer">All homestay reviews ↗</a></GlassButton>
+              <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest"><a href="https://www.airbnb.co.uk/experiences/471573?modal=REVIEWS" target="_blank" rel="noreferrer">All tour reviews ↗</a></GlassButton>
+              <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest"><a href="https://www.airbnb.com/users/profile/1462830811218687281" target="_blank" rel="noreferrer">Verified host profile ↗</a></GlassButton>
             </div>
           </div>
         </section>

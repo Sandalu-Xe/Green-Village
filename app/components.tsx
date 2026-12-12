@@ -1,3 +1,4 @@
+import { GlassButton } from "@/components/liquid-glass";
 import { galleryPhotos, guestPhotos, type GalleryPhoto } from "./gallery-data";
 import { InteractiveGallery } from "./interactive-gallery";
 
@@ -45,7 +46,7 @@ export function Gallery({ limit = 9 }: { limit?: number }) {
   return (
     <>
       <PhotoGrid photos={visiblePhotos} priorityCount={2} />
-      {limit ? <div className="gallery-more"><a className="button button--forest" href="/gallery">View all {galleryPhotos.length} photographs</a></div> : null}
+      {limit ? <div className="gallery-more"><GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest"><a href="/gallery">View all {galleryPhotos.length} photographs</a></GlassButton></div> : null}
     </>
   );
 }
@@ -55,7 +56,7 @@ export function SimpleCta() {
     <section className="closing-cta">
       <div className="shell closing-cta__inner">
         <div><p className="eyebrow eyebrow--light">A personal journey</p><h2>Let&apos;s plan your time in Anuradhapura.</h2></div>
-        <a className="button button--cream" href="/contact">Plan your visit</a>
+        <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest"><a href="/contact">Plan your visit</a></GlassButton>
       </div>
     </section>
   );

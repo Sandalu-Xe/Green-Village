@@ -99,7 +99,7 @@ export default function Home() {
                 <div><strong>4.97</strong><span>Airbnb rating</span></div>
                 <div><strong>★★★★★</strong><span>Highest reviewed guide</span></div>
               </div>
-              <a className="button button--forest" href="/about">Read our story</a>
+              <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest"><a href="/about">Read our story</a></GlassButton>
             </div>
           </div>
         </section>
@@ -145,7 +145,7 @@ export default function Home() {
               <p className="eyebrow eyebrow--light">Plan your stay</p>
               <h2>Ready to experience Anuradhapura differently?</h2>
             </div>
-            <a className="button button--cream" href="/contact">Plan your visit</a>
+            <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest"><a href="/contact">Plan your visit</a></GlassButton>
           </div>
         </section>
       </main>

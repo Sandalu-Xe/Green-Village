@@ -1,3 +1,4 @@
+import { GlassButton } from "@/components/liquid-glass";
 import { experienceCards } from "../_data/site";
 import type { Metadata } from "next";
 import { PageHero, SectionHeading, SimpleCta } from "../components";
@@ -105,7 +106,7 @@ export default function ExperiencesPage() {
                   <div><dt>Group size</dt><dd>Up to 10 guests</dd></div>
                   <div><dt>Meeting area</dt><dd>Mirisawetiya Stupa</dd></div>
                 </dl>
-                <a className="button button--forest" href="https://www.airbnb.co.uk/experiences/471573" target="_blank" rel="noreferrer">See dates on Airbnb ↗</a>
+                <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest"><a href="https://www.airbnb.co.uk/experiences/471573" target="_blank" rel="noreferrer">See dates on Airbnb ↗</a></GlassButton>
               </div>
               <div className="tour-feature__route">
                 {[

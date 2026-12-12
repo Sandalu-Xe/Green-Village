@@ -1,3 +1,4 @@
+import { GlassButton } from "@/components/liquid-glass";
 import { ContactForm } from "./contact-form";
 import type { Metadata } from "next";
 import { PageHero, SectionHeading } from "../components";
@@ -26,10 +27,10 @@ export default function ContactPage() {
             </div>
             <div className="contact-options">
               <article>
-                <span>01</span><div><p className="eyebrow">Stay</p><h3>Green Village homestay</h3><p>Check dates, current pricing, room details and message the host.</p><a className="button button--forest" href="https://www.airbnb.com/rooms/13886001" target="_blank" rel="noreferrer">Open the homestay ↗</a></div>
+                <span>01</span><div><p className="eyebrow">Stay</p><h3>Green Village homestay</h3><p>Check dates, current pricing, room details and message the host.</p><GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest"><a href="https://www.airbnb.com/rooms/13886001" target="_blank" rel="noreferrer">Open the homestay ↗</a></GlassButton></div>
               </article>
               <article>
-                <span>02</span><div><p className="eyebrow">Tour</p><h3>Anuradhapura with Gunarathna</h3><p>See available tour dates, current pricing and experience requirements.</p><a className="button button--outline" href="https://www.airbnb.co.uk/experiences/471573" target="_blank" rel="noreferrer">Open the tour ↗</a></div>
+                <span>02</span><div><p className="eyebrow">Tour</p><h3>Anuradhapura with Gunarathna</h3><p>See available tour dates, current pricing and experience requirements.</p><GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--forest"><a href="https://www.airbnb.co.uk/experiences/471573" target="_blank" rel="noreferrer">Open the tour ↗</a></GlassButton></div>
               </article>
             </div>
           </div>
