@@ -9,10 +9,12 @@
 .village-glass-button--cream { background: #f5f3ed; color: #183e30; }
 .village-glass-button:focus-visible { outline: 3px solid #a44422; outline-offset: 4px; }
 .gallery-view-controls { padding-block: 28px 0; display: flex; justify-content: center; }
-.village-glass-tabs { max-width: 100%; }
-.village-glass-tabs [role="radio"] { min-height: 44px; }
+.village-glass-tabs { max-width: 100%; color-scheme: light; background: #fff; border: 1px solid #b9c9bb; }
+.village-glass-tabs [role="radio"] { min-height: 48px; padding-inline: 20px; color: #354b3f; font-size: 1rem; font-weight: 700; }
+.village-glass-tabs [role="radio"]:hover { color: #132d23; }
+.village-glass-tabs [role="radio"][aria-checked="true"] { color: #132d23; }
 .village-glass-tabs [role="radio"]:focus-visible { outline: 3px solid #a44422; outline-offset: 2px; }
-.village-glass-tabs [data-glass-highlight] { background: #dbe5d7; }
+.village-glass-tabs [data-glass-highlight] { background: #cbdcc6; box-shadow: inset 0 0 0 1px #a6bda0; }
 .gallery-view-panel[hidden] { display: none; }
 
 /* A page-navigation adaptation of the segmented glass treatment. */
