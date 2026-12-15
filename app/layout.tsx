@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: "%s | Green Village Anuradhapura",
   },
   description:
-    "A peaceful family homestay and personal Anuradhapura experiences with Gunarathna, a local teacher and guide.",
+    "A peaceful family homestay and personal Anuradhapura experiences with Heenkenda, a local teacher and guide.",
   icons: {
     icon: "/green-village-icon.png",
     apple: "/green-village-logo.png",

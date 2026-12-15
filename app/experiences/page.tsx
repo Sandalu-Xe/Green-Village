@@ -12,7 +12,7 @@ export default function ExperiencesPage() {
         <PageHero
           eyebrow="Tours & experiences"
           title="Walk through 2,500 years of living history."
-          intro="Visit the world's oldest documented planted tree, stand before towering ancient stupas, explore royal gardens and monastery ruins — all with Gunarathna by your side, sharing the history, Buddhism, culture and traditions that still shape this sacred city."
+          intro="Visit the world's oldest documented planted tree, stand before towering ancient stupas, explore royal gardens and monastery ruins — all with Heenkenda by your side, sharing the history, Buddhism, culture and traditions that still shape this sacred city."
           image="/images/experiences/521903808b0729ec.avif"
           imageAlt="White stupa framed by trees in Anuradhapura"
         />
@@ -22,7 +22,7 @@ export default function ExperiencesPage() {
           <div className="shell">
             <SectionHeading
               eyebrow="Places you'll visit"
-              title="Every monument has a story. Gunarathna tells it."
+              title="Every monument has a story. Heenkenda tells it."
               intro="This is not a checklist tour. Each site is introduced with its history, Buddhist significance, cultural meaning and the traditions that locals still practice here today."
             />
             <div className="landmark-grid">
@@ -64,13 +64,13 @@ export default function ExperiencesPage() {
               <article className="landmark-card">
                 <span className="landmark-card__number">08</span>
                 <h3>Other Stupas &amp; Sacred Sites</h3>
-                <p>Mirisawetiya, Abhayagiriya and more — Gunarathna selects the route based on your time, interests and the most meaningful way to experience the sacred city.</p>
+                <p>Mirisawetiya, Abhayagiriya and more — Heenkenda selects the route based on your time, interests and the most meaningful way to experience the sacred city.</p>
               </article>
             </div>
           </div>
         </section>
 
-        {/* ── What Gunarathna shares ──────────────────────── */}
+        {/* ── What Heenkenda shares ──────────────────────── */}
         <section className="section">
           <div className="shell split split--balanced">
             <SectionHeading
@@ -79,7 +79,7 @@ export default function ExperiencesPage() {
             />
             <div className="prose">
               <p>
-                Gunarathna doesn&apos;t just point at ruins. He explains why the Bodhi Tree
+                Heenkenda doesn&apos;t just point at ruins. He explains why the Bodhi Tree
                 is still worshipped today, what each stupa symbolises in Buddhist philosophy,
                 how the ancient irrigation systems shaped Sri Lankan civilisation, and the
                 traditional customs and rituals you can still see in villages around
@@ -116,7 +116,7 @@ export default function ExperiencesPage() {
                   ["04", "Jetavanaramaya & Museum", "Explore the massive stupa and its museum, discovering artefacts and the stories behind this once-towering structure."],
                   ["05", "Isurumuniya & Royal Garden", "Visit the rock temple's carvings, then find calm in the ancient royal pleasure gardens beside the water."],
                   ["06", "Wessagiriya & other sacred sites", "Discover the monastery caves, meditation platforms and quieter monuments that reveal monastic life beyond the main sites."],
-                  ["07", "History, Buddhism & tradition", "Throughout the day, Gunarathna shares the history, Buddhist teachings, cultural significance and traditional practices that connect past to present."],
+                  ["07", "History, Buddhism & tradition", "Throughout the day, Heenkenda shares the history, Buddhist teachings, cultural significance and traditional practices that connect past to present."],
                 ].map(([number, title, text]) => <div className="route-stop" key={number}><span>{number}</span><div><h3>{title}</h3><p>{text}</p></div></div>)}
               </div>
             </div>
@@ -153,7 +153,7 @@ export default function ExperiencesPage() {
               <article className="transport-card">
                 <span className="transport-card__icon">🔑</span>
                 <h3>Your Own Vehicle</h3>
-                <p>If you have your own wheels — whether rented or personal — Gunarathna will guide you along the best route.</p>
+                <p>If you have your own wheels — whether rented or personal — Heenkenda will guide you along the best route.</p>
                 <span className="soft-label">Flexible &amp; convenient</span>
               </article>
             </div>
@@ -182,7 +182,7 @@ export default function ExperiencesPage() {
             <div className="info-grid info-grid--four">
               <article className="info-card"><h3>Temple clothing</h3><p>Cover shoulders and legs. Shoes and hats are removed at sacred areas.</p></article>
               <article className="info-card"><h3>Entry fees</h3><p>Heritage tickets and selected temple fees may be separate. Confirm current prices before your day.</p></article>
-              <article className="info-card"><h3>Getting around</h3><p>The ancient city is spread out. Choose a bicycle, tuk tuk, car or bring your own vehicle — Gunarathna adapts the tour to whichever suits you best.</p></article>
+              <article className="info-card"><h3>Getting around</h3><p>The ancient city is spread out. Choose a bicycle, tuk tuk, car or bring your own vehicle — Heenkenda adapts the tour to whichever suits you best.</p></article>
               <article className="info-card"><h3>Comfort</h3><p>Bring water, sun protection and footwear that is easy to remove.</p></article>
             </div>
           </div>

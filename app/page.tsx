@@ -10,18 +10,18 @@ export default function Home() {
     <>
       <main>
         <section className="home-hero">
-          <div className="home-hero__image" role="img" aria-label="Gunarathna and his family welcoming guests at Green Village" />
+          <div className="home-hero__image" role="img" aria-label="Portrait of Heenkenda, your Green Village host and guide" />
           <div className="home-hero__overlay" />
           <div className="shell home-hero__content">
             <p className="eyebrow eyebrow--light">Homestay · Local guide · Village life</p>
             <h1>Stay local.<br /><em>Explore ancient</em> Anuradhapura.</h1>
             <p className="hero-copy">
-              A peaceful village homestay and personal journeys with Gunarathna —
+              A peaceful village homestay and personal journeys with Heenkenda —
               a local English teacher, volunteer and Airbnb&apos;s highest-reviewed guide.
             </p>
             <div className="button-row">
               <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button"><a href="/stay">Explore the homestay</a></GlassButton>
-              <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--cream"><a href="/experiences">Tour with Gunarathna</a></GlassButton>
+              <GlassButton asChild material="tinted" size="lg" pull={false} className="village-glass-button village-glass-button--cream"><a href="/experiences">Tour with Heenkenda</a></GlassButton>
             </div>
           </div>
           <div className="hero-note">Thalawa · North Central Province · Sri Lanka</div>
@@ -42,7 +42,7 @@ export default function Home() {
                 Share a meal, learn a story and discover places with someone who calls
                 this region home.
               </p>
-              <a className="text-link" href="/about">Meet Gunarathna <span aria-hidden="true">→</span></a>
+              <a className="text-link" href="/about">Meet Heenkenda <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </section>
@@ -77,17 +77,17 @@ export default function Home() {
           <div className="shell story-grid">
             <div className="story-photo">
               <img
-                src="/images/family-guest-welcome.webp"
-                alt="Gunarathna welcoming guests at Green Village with a warm smile"
+                src="/images/heenkenda-portrait.webp"
+                alt="Heenkenda smiling in his tour guide uniform"
               />
               <span className="story-photo__caption">From the classroom to the sacred city — a guide shaped by kindness.</span>
             </div>
             <div className="story-copy">
               <p className="eyebrow">Your host and guide</p>
-              <h2>Meet Gunarathna</h2>
+              <h2>Meet Heenkenda</h2>
               <p className="story-quote">&ldquo;I teach because I believe knowledge should reach everyone. I guide because every traveller deserves to feel this place.&rdquo;</p>
               <p>
-                Gunarathna is an English teacher who has spent years educating children
+                Heenkenda is an English teacher who has spent years educating children
                 in the Sri Lankan countryside — many of them from underprivileged families
                 he supports as a volunteer. With more than twenty years in the tourism
                 industry and the highest-reviewed tour guide status on Airbnb,
@@ -109,7 +109,7 @@ export default function Home() {
             <SectionHeading
               eyebrow="Real moments from Green Village"
               title="The stay, the sacred city and the people you meet."
-              intro="A curated preview from the real Green Village homestay and Gunarathna's Anuradhapura experience."
+              intro="A curated preview from the real Green Village homestay and Heenkenda's Anuradhapura experience."
             />
             <Gallery />
           </div>

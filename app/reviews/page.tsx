@@ -13,8 +13,8 @@ export default function ReviewsPage() {
           eyebrow="Guest impressions"
           title="Remembered for kindness, knowledge and connection."
           intro="Across the stay and guided tour, travellers return to the same themes: feeling at home, learning deeply and wishing they had stayed longer."
-          image="/images/family-guest-welcome.webp"
-          imageAlt="Gunarathna and his family with happy Green Village guests"
+          image="/images/heenkenda-portrait.webp"
+          imageAlt="Portrait of Heenkenda, your Green Village host and guide"
         />
 
         <section className="section trust-band">
@@ -29,7 +29,7 @@ export default function ReviewsPage() {
               <span>Tour · 100 Airbnb reviews</span>
               <small>View verified reviews ↗</small>
             </a>
-            <a href="https://www.airbnb.com/users/profile/1462830811218687281" target="_blank" rel="noreferrer" aria-label="Open Gunarathna's verified Airbnb host profile">
+            <a href="https://www.airbnb.com/users/profile/1462830811218687281" target="_blank" rel="noreferrer" aria-label="Open Heenkenda's verified Airbnb host profile">
               <strong>4.97 / 5</strong>
               <span>Host profile · 176 reviews</span>
               <small>Open verified profile ↗</small>

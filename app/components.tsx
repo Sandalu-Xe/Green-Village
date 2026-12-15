@@ -23,7 +23,7 @@ export function PageHero({ eyebrow, title, intro, image, imageAlt }: { eyebrow: 
         </div>
         <div className="page-hero__image-wrap">
           <img
-            className={`page-hero__image ${image.includes("family-guest-welcome") ? "page-hero__image--people" : ""}`}
+            className={`page-hero__image ${image.includes("heenkenda-portrait") ? "page-hero__image--people" : ""}`}
             src={image}
             alt={imageAlt}
             fetchPriority="high"

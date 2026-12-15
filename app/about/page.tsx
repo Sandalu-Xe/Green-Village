@@ -1,18 +1,18 @@
 import type { Metadata } from "next";
 import { PageHero, SectionHeading, SimpleCta } from "../components";
 
-export const metadata: Metadata = { title: "About Gunarathna — Teacher, Volunteer & Guide" };
+export const metadata: Metadata = { title: "About Heenkenda — Teacher, Volunteer & Guide" };
 
 export default function AboutPage() {
   return (
     <>
       <main>
         <PageHero
-          eyebrow="Meet Gunarathna"
+          eyebrow="Meet Heenkenda"
           title="A teacher who became the island's most loved guide."
-          intro="From a countryside classroom to the sacred ruins of Anuradhapura — Gunarathna's journey has always been about sharing what he loves."
-          image="/images/family-guest-welcome.webp"
-          imageAlt="Gunarathna welcoming guests warmly at Green Village"
+          intro="From a countryside classroom to the sacred ruins of Anuradhapura — Heenkenda's journey has always been about sharing what he loves."
+          image="/images/heenkenda-portrait.webp"
+          imageAlt="Heenkenda, your Green Village host and guide"
         />
 
         {/* ── The story ───────────────────────────────────── */}
@@ -21,15 +21,15 @@ export default function AboutPage() {
             <SectionHeading eyebrow="His story" title="Two decades of sharing this place with the world." />
             <div className="prose">
               <p>
-                Gunarathna is, first and foremost, an English teacher. For years he has taught
+                Heenkenda is, first and foremost, an English teacher. For years he has taught
                 children in the countryside — not in city schools, but in the communities that
                 need it most. Many of these children come from underprivileged families, and
-                Gunarathna supports them as a volunteer, giving his time, patience and
+                Heenkenda supports them as a volunteer, giving his time, patience and
                 encouragement freely.
               </p>
               <p>
                 That same passion for teaching found another home in tourism. With more than
-                twenty years in the industry, Gunarathna brings the ancient city to life for
+                twenty years in the industry, Heenkenda brings the ancient city to life for
                 travellers from every corner of the world. His fluent English, calm storytelling
                 and deep knowledge of Buddhist heritage turn a tour into something far more
                 personal — a conversation, a friendship, a memory.
@@ -48,7 +48,7 @@ export default function AboutPage() {
             <SectionHeading
               eyebrow="A journey in milestones"
               title="From the classroom to the sacred city."
-              intro="Every chapter of Gunarathna's life has been about connecting people to knowledge, culture and each other."
+              intro="Every chapter of Heenkenda's life has been about connecting people to knowledge, culture and each other."
             />
             <div className="journey-grid">
               <article className="journey-card">
@@ -95,7 +95,7 @@ export default function AboutPage() {
               <article><span>01</span><h3>Warmth</h3><p>Guests are treated with the same care he gives his students — patience, kindness and a genuine smile.</p></article>
               <article><span>02</span><h3>Understanding</h3><p>History and Buddhist culture are explained clearly, respectfully and at a pace that lets you truly absorb it.</p></article>
               <article><span>03</span><h3>Connection</h3><p>Meals, village routines and conversation create space for the kind of cultural exchange that stays with you.</p></article>
-              <article><span>04</span><h3>Community</h3><p>Hosting supports Gunarathna&apos;s continuing volunteer work with local students and families in the countryside.</p></article>
+              <article><span>04</span><h3>Community</h3><p>Hosting supports Heenkenda&apos;s continuing volunteer work with local students and families in the countryside.</p></article>
             </div>
           </div>
         </section>
@@ -108,7 +108,7 @@ export default function AboutPage() {
               <SectionHeading eyebrow="A positive local story" title="A teacher's heart, a traveller's trust." />
               <div className="prose">
                 <p>
-                  Long before hosting his first guest, Gunarathna was already giving back.
+                  Long before hosting his first guest, Heenkenda was already giving back.
                   As a volunteer English teacher in the countryside, he has helped children
                   who might otherwise have no access to language education — providing
                   stationery, uniforms and learning materials from his own resources.

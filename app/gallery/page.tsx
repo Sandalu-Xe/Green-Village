@@ -5,7 +5,7 @@ import { stayPhotos, tourPhotos } from "../gallery-data";
 
 export const metadata: Metadata = {
   title: "Gallery",
-  description: "Photographs from Green Village homestay and Gunarathna's Anuradhapura tours.",
+  description: "Photographs from Green Village homestay and Heenkenda's Anuradhapura tours.",
 };
 
 export default function GalleryPage() {
@@ -41,7 +41,7 @@ export default function GalleryPage() {
               <SectionHeading
                 eyebrow={`Tours & experiences · ${tourPhotos.length} photographs`}
                 title="Ancient Anuradhapura, personally shared."
-                intro="Sacred monuments, rock temples, reservoirs, village landscapes and moments with Gunarathna's guests."
+                intro="Sacred monuments, rock temples, reservoirs, village landscapes and moments with Heenkenda's guests."
               />
               <a className="text-link" href="https://www.airbnb.co.uk/experiences/471573" target="_blank" rel="noreferrer">View the tour on Airbnb ↗</a>
             </div>

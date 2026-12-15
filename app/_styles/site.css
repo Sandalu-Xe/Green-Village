@@ -53,7 +53,7 @@ h1, h2, h3 { color: var(--forest-dark); }
 .text-link { display: inline-flex; align-items: center; gap: 10px; padding-bottom: 4px; border-bottom: 1px solid currentColor; color: var(--forest); font-size: .84rem; font-weight: 750; }
 
 .home-hero { position: relative; align-items: center; }
-.home-hero__image { inset: 0; background-image: url("/images/family-guest-welcome.webp"); background-size: cover; }
+.home-hero__image { inset: 0; background-image: url("/images/heenkenda-portrait.webp"); background-size: cover; }
 .home-hero__overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,34,27,.94) 0%, rgba(8,34,27,.68) 45%, rgba(8,34,27,.12) 78%), linear-gradient(0deg, rgba(8,34,27,.45), transparent 45%); }
 .home-hero__content { position: relative; z-index: 1; }
 .home-hero h1 { max-width: 850px; margin-bottom: 28px; }
@@ -593,3 +593,12 @@ section[id] { scroll-margin-top: 110px; }
 .contact-honeypot { display: none; }
 .contact-status { min-height: 1.5em; font-weight: 650; }
 .contact-status--error { color: #9f2b16; }
+
+.footer-socials a.social-facebook, .footer-socials a.social-facebook:hover { background: #0866ff; border-color: #0866ff; color: #fff; }
+.footer-socials a.social-instagram, .footer-socials a.social-instagram:hover { background: radial-gradient(circle at 30% 105%, #feda75 0%, #fa7e1e 26%, #d62976 52%, #962fbf 75%, #4f5bd5 100%); border-color: #d62976; color: #fff; }
+.footer-socials a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.footer-developer { min-height: 44px; display: inline-flex; align-items: center; color: #ead7ad; text-decoration: underline; text-underline-offset: 4px; }
+.footer-developer:hover { color: white; }
+
+.home-hero__image { background-position: center 22%; }
+.page-hero__image--people, .story-photo img[src$="heenkenda-portrait.webp"], .gallery-item img[src$="heenkenda-portrait.webp"] { object-position: center 22%; }

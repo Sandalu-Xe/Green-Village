@@ -51,7 +51,7 @@ export default function StayPage() {
             </div>
             <ol className="timeline">
               <li><span>Morning</span><div><h3>Wake with the village</h3><p>Listen to birds, take breakfast on the veranda and decide how you want the day to unfold.</p></div></li>
-              <li><span>Day</span><div><h3>Explore with local context</h3><p>Visit Anuradhapura, cycle nearby roads or plan a wildlife day with Gunarathna.</p></div></li>
+              <li><span>Day</span><div><h3>Explore with local context</h3><p>Visit Anuradhapura, cycle nearby roads or plan a wildlife day with Heenkenda.</p></div></li>
               <li><span>Evening</span><div><h3>Return to the family table</h3><p>Learn a recipe, share a home-cooked meal and slow down under the palms.</p></div></li>
             </ol>
           </div>

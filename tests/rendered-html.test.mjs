@@ -59,3 +59,15 @@ test('security headers match on Sites and Vercel; exports contain no server or s
   const files = await readdir(out, { recursive: true });
   assert.ok(!files.some(file => /(^|\/)(?:node_modules|\.env[^/]*|\.git|server)(\/|$)|\.map$/.test(file)));
 });
+
+test('host and footer updates remove the retired portrait and LinkedIn', async () => {
+  for (const route of Object.keys(expected)) {
+    const html = await readFile(new URL(`${route}.html`, out), 'utf8');
+    assert.doesNotMatch(html, /Gunarathna|Gunarathana|family-guest-welcome|linkedin\.com|aria-label="LinkedIn"/i);
+    assert.match(html, /Developed by Xlogica/);
+    assert.match(html, /https:\/\/www\.facebook\.com\/share\/1ChbmVignv\//);
+    assert.match(html, /https:\/\/www\.facebook\.com\/share\/1A6dHj19ND\//);
+  }
+  await access(new URL('images/heenkenda-portrait.webp', out));
+  await assert.rejects(access(new URL('images/family-guest-welcome.webp', out)));
+});
