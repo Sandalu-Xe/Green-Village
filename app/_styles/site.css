@@ -597,8 +597,11 @@ section[id] { scroll-margin-top: 110px; }
 .footer-socials a.social-facebook, .footer-socials a.social-facebook:hover { background: #0866ff; border-color: #0866ff; color: #fff; }
 .footer-socials a.social-instagram, .footer-socials a.social-instagram:hover { background: radial-gradient(circle at 30% 105%, #feda75 0%, #fa7e1e 26%, #d62976 52%, #962fbf 75%, #4f5bd5 100%); border-color: #d62976; color: #fff; }
 .footer-socials a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
-.footer-developer { min-height: 44px; display: inline-flex; align-items: center; color: #ead7ad; text-decoration: underline; text-underline-offset: 4px; }
-.footer-developer:hover { color: white; }
+.footer-developer { display: inline-flex; align-items: center; gap: 8px; color: #ead7ad; }
+.footer-developer a { display: block; width: 120px; height: 44px; overflow: hidden; position: relative; border-radius: 4px; }
+.footer-developer img { position: absolute; width: 156px; max-width: none; height: auto; left: -16px; top: -55px; }
+.footer-developer a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+.footer-developer__name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
 .home-hero__image { background-position: center 22%; }
 .page-hero__image--people, .story-photo img[src$="heenkenda-portrait.webp"], .gallery-item img[src$="heenkenda-portrait.webp"] { object-position: center 22%; }

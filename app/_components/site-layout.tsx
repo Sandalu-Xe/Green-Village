@@ -92,7 +92,7 @@ export function Footer() {
       </div>
       <div className="shell footer-bottom">
         <span>© 2026 Green Village Anuradhapura</span>
-        <a className="footer-developer" href="https://www.facebook.com/share/1ChbmVignv/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Developed by Xlogica</a>
+        <span className="footer-developer">Developed by <a aria-label="Xlogica on Facebook" href="https://www.facebook.com/share/1ChbmVignv/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><img src="/images/xlogica-logo.png" alt="Xlogica" width="120" height="44" loading="lazy" /><span className="footer-developer__name">Xlogica</span></a></span>
         <span>Thalawa, North Central Province, Sri Lanka</span>
       </div>
     </footer>
